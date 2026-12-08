@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Отсечение геометрии · Вариант 15</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><span>Компьютерная графика / Лабораторная № 5</span><strong>Вариант 15</strong></header>
+<h1>Отсечение геометрии</h1>
+<div class="layout"><aside>
+<h2>Параметры сцены</h2>
+<label>Пример<select id="example"></select></label>
+<label>Алгоритм<select id="method"></select></label>
+<label class="upload">Открыть файл отрезков<input id="file" type="file" accept=".txt,text/plain"></label>
+<hr><h2>Окно отсечения</h2><div class="bounds" id="bounds"></div>
+<button id="apply">Применить координаты</button>
+<p id="error" role="alert"></p>
+</aside><section><div class="plothead"><h2>Координатная плоскость</h2><button id="fit">По размеру</button></div>
+<canvas id="plot" aria-label="Интерактивная координатная плоскость"></canvas>
+<div class="legend"><span>Исходная фигура</span><span>Окно</span><span>Видимая часть</span></div>
+<p class="hint">Тяните границу окна, фигуру или её вершину. Shift + перетаскивание угла меняет размер окна. Колесо меняет масштаб, перетаскивание фона сдвигает плоскость.</p>
+<div id="summary" aria-live="polite"></div></section></div>
+<details><summary>Сравнение алгоритмов на 500 000 отрезках</summary>
+<p>Оба метода обрабатывают одинаковые 50 пакетов по 10 000 отрезков при движущемся окне.</p>
+<button id="run">Запустить сравнение</button><div id="report" aria-live="polite"></div></details>
+</main><script src="editor.js"></script></body></html>
